@@ -1,0 +1,171 @@
+{
+  "Panto.L": {
+    "Crown glass.L": 0,
+    "Keyhole bridge": 0,
+    "Lug.L": 0
+  },
+  "Crown glass.L": {
+    "Suzu • cheek to chin": 1.843,
+    "Amethyst.L": 15.102,
+    "Sable liner.L": 15.7
+  },
+  "Temple.L": {
+    "Lug.L": 0,
+    "Auricle.L": 0,
+    "Temple fan 0.L": 14.02,
+    "Velvet • roots": 3.312
+  },
+  "Auricle.L": {
+    "Suzu • cheek to chin": 0,
+    "Temple.L": 0
+  },
+  "Plait 1.L": {
+    "Sailor • fall.L": 2.533,
+    "Cambric • tuck": 7.484,
+    "Bishop sleeve.L": 47.325
+  },
+  "Cuff.L": {
+    "Bishop sleeve.L": 0,
+    "Metacarpus.L": 0
+  },
+  "Bishop sleeve.L": {
+    "Cambric • tuck": 0
+  },
+  "Quarter.L": {
+    "Leather sole.L": 0,
+    "Denier 60.L": 0,
+    "Vamp.L": 0,
+    "Penny keeper.L": 0
+  },
+  "Denier 60.L": {
+    "Clavicle • neck": 0
+  },
+  "Plait 0.L": {
+    "Velvet • roots": 0,
+    "Plait 1.L": 0,
+    "Ribbon • binding.L": 0,
+    "Tassel 2.L": 0
+  },
+  "Silk point.L": {
+    "Silk • square knot": 0
+  },
+  "Thumb polish.L": {
+    "Metacarpus.L": 0
+  },
+  "Blossom 0.L": {
+    "Metacarpus.L": 0
+  },
+  "Blossom 1.L": {
+    "Metacarpus.L": 0
+  },
+  "Blossom 2.L": {
+    "Metacarpus.L": 0
+  },
+  "Blossom 3.L": {
+    "Metacarpus.L": 0
+  },
+  "Sailor • fall.L": {
+    "Cambric • tuck": 0,
+    "Neckerchief.L": 0,
+    "Shield • inset": 0
+  },
+  "Neckerchief.L": {
+    "Silk • square knot": 0
+  },
+  "Panto.R": {
+    "Crown glass.R": 0,
+    "Keyhole bridge": 0,
+    "Lug.R": 0
+  },
+  "Crown glass.R": {
+    "Suzu • cheek to chin": 1.882,
+    "Amethyst.R": 15.091,
+    "Sable liner.R": 15.7
+  },
+  "Temple.R": {
+    "Lug.R": 0,
+    "Auricle.R": 0,
+    "Temple fan 0.R": 9.961,
+    "Velvet • roots": 3.661
+  },
+  "Auricle.R": {
+    "Suzu • cheek to chin": 0,
+    "Temple.R": 0
+  },
+  "Plait 1.R": {
+    "Sailor • fall.R": 2.449,
+    "Cambric • tuck": 6.944,
+    "Bishop sleeve.R": 46.26
+  },
+  "Cuff.R": {
+    "Bishop sleeve.R": 0,
+    "Metacarpus.R": 0
+  },
+  "Bishop sleeve.R": {
+    "Cambric • tuck": 0
+  },
+  "Quarter.R": {
+    "Leather sole.R": 0,
+    "Denier 60.R": 0,
+    "Vamp.R": 0,
+    "Penny keeper.R": 0
+  },
+  "Denier 60.R": {
+    "Clavicle • neck": 0
+  },
+  "Plait 0.R": {
+    "Velvet • roots": 0,
+    "Plait 1.R": 0,
+    "Ribbon • binding.R": 0,
+    "Tassel 2.R": 0
+  },
+  "Silk point.R": {
+    "Silk • square knot": 0
+  },
+  "Thumb polish.R": {
+    "Metacarpus.R": 0
+  },
+  "Blossom 0.R": {
+    "Metacarpus.R": 0
+  },
+  "Blossom 1.R": {
+    "Metacarpus.R": 0
+  },
+  "Blossom 2.R": {
+    "Metacarpus.R": 0
+  },
+  "Blossom 3.R": {
+    "Metacarpus.R": 0
+  },
+  "Sailor • fall.R": {
+    "Cambric • tuck": 0,
+    "Neckerchief.R": 0,
+    "Shield • inset": 0
+  },
+  "Neckerchief.R": {
+    "Silk • square knot": 0
+  },
+  "Kilt • 20 pressed returns": {
+    "Waistband": 0
+  },
+  "Silk • belly": {
+    "Bordeaux • bias cut crown": 0
+  },
+  "Cabillou": {
+    "Bordeaux • bias cut crown": 0
+  },
+  "Velvet • roots": {
+    "Bordeaux • bias cut crown": 0,
+    "Suzu • cheek to chin": 0
+  },
+  "Shield • inset": {
+    "Cambric • tuck": 0,
+    "Clavicle • neck": 6.421,
+    "Sailor • fall.L": 0
+  },
+  "Cambric • tuck": {
+    "Waistband": 0,
+    "Clavicle • neck": 0
+  },
+  "units": "mm. Evaluated viewport. 0 means surfaces intersect or touch. Nonzero is approximate minimum vertex-to-surface clearance. Individual neighbors, not a penetration test."
+}

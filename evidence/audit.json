@@ -1,0 +1,2693 @@
+{
+  "Blender": "5.2.6 LTS",
+  "opened": "reopen\\Local.blend",
+  "camera": "CAM • Cover",
+  "frame": 1,
+  "threads": 4,
+  "objects": {
+    "CAMERA": 45,
+    "EMPTY": 56,
+    "LIGHT": 3,
+    "MESH": 187,
+    "CURVE": 605
+  },
+  "collections": 22,
+  "modifiers": {
+    "SUBSURF": 186,
+    "SOLIDIFY": 185
+  },
+  "constraints": {
+    "TRACK_TO": 45,
+    "LIMIT_SCALE": 1
+  },
+  "materials": 51,
+  "actions": 0,
+  "libraries": 0,
+  "external_paths": [],
+  "images": [],
+  "no_uv": [],
+  "armatures": 0,
+  "strands": [
+    "Plait 0.R",
+    "Plait 1.R",
+    "Plait 2.R",
+    "Plait 0.L",
+    "Plait 1.L",
+    "Plait 2.L"
+  ],
+  "source_faces": 100624,
+  "source_verts": 105912,
+  "quad_fraction": 0.99777,
+  "edit_groups": {
+    "Suzu • cheek to chin": {
+      "Orbit.L": 231,
+      "Orbit.R": 231,
+      "Nasal bridge": 161,
+      "Lip plane": 213,
+      "Mandible": 1050,
+      "Chin": 721
+    },
+    "Metacarpus.L": {
+      "01 Thumb": 154,
+      "01 Thumb / Proximal": 84,
+      "01 Thumb / Distal": 70,
+      "02 Index": 176,
+      "02 Index / Proximal": 56,
+      "02 Index / Middle": 48,
+      "02 Index / Distal": 72,
+      "03 Middle": 176,
+      "03 Middle / Proximal": 56,
+      "03 Middle / Middle": 48,
+      "03 Middle / Distal": 72,
+      "04 Ring": 176,
+      "04 Ring / Proximal": 56,
+      "04 Ring / Middle": 48,
+      "04 Ring / Distal": 72,
+      "05 Little": 176,
+      "05 Little / Proximal": 56,
+      "05 Little / Middle": 48,
+      "05 Little / Distal": 72
+    },
+    "Metacarpus.R": {
+      "01 Thumb": 154,
+      "01 Thumb / Proximal": 84,
+      "01 Thumb / Distal": 70,
+      "02 Index": 176,
+      "02 Index / Proximal": 56,
+      "02 Index / Middle": 48,
+      "02 Index / Distal": 72,
+      "03 Middle": 176,
+      "03 Middle / Proximal": 56,
+      "03 Middle / Middle": 48,
+      "03 Middle / Distal": 72,
+      "04 Ring": 176,
+      "04 Ring / Proximal": 56,
+      "04 Ring / Middle": 48,
+      "04 Ring / Distal": 72,
+      "05 Little": 176,
+      "05 Little / Proximal": 56,
+      "05 Little / Middle": 48,
+      "05 Little / Distal": 72
+    },
+    "Auricle.L": {
+      "01 Helix": 480,
+      "02 Helical root": 493,
+      "13 Lobule": 257,
+      "06 Scapha": 362,
+      "10 Tragus": 160,
+      "12 Intertragic notch": 70,
+      "04 Superior crus": 181,
+      "05 Inferior crus": 166,
+      "07 Triangular fossa": 53,
+      "03 Antihelix": 471,
+      "09 Concha lower": 1167,
+      "08 Concha upper": 241,
+      "14 Canal recess": 205,
+      "11 Antitragus": 55
+    },
+    "Auricle.R": {
+      "01 Helix": 480,
+      "02 Helical root": 493,
+      "13 Lobule": 257,
+      "06 Scapha": 362,
+      "10 Tragus": 160,
+      "12 Intertragic notch": 70,
+      "04 Superior crus": 181,
+      "05 Inferior crus": 166,
+      "07 Triangular fossa": 53,
+      "03 Antihelix": 471,
+      "09 Concha lower": 1167,
+      "08 Concha upper": 241,
+      "14 Canal recess": 205,
+      "11 Antitragus": 55
+    },
+    "Clavicle • neck": {
+      "01 Nape": 289,
+      "02 Sternomastoid": 427,
+      "03 Shoulder slope": 264,
+      "04 Chest": 317,
+      "05 Thoracic arc": 428,
+      "06 Waist": 256
+    },
+    "Cambric • tuck": {
+      "01 Yoke": 560,
+      "02 Bodice front": 405,
+      "03 Shoulder blade": 494,
+      "04 Blousing": 640
+    }
+  },
+  "faults": {},
+  "boundary": 6000,
+  "tris_eval_viewport": 931256,
+  "no_material": [],
+  "duplicate_suffix": [],
+  "min_z_m": -1.3969838619232178e-08,
+  "max_z_m": 1.6427985429763794,
+  "sync": {
+    "HEM • length": 22,
+    "OPTICAL • bridge": 28,
+    "PIN • swallow": 41,
+    "BRAID.L": 23,
+    "BRAID.R": 23
+  },
+  "hem_test": {
+    "before": {
+      "top_m": 1.0502421855926514,
+      "bottom_m": 0.44895878434181213,
+      "height_m": 0.6012834012508392,
+      "waist_top_m": 1.0873671770095825,
+      "waist_bottom_m": 1.0399596691131592,
+      "hem_scale_z": 1.0
+    },
+    "after": {
+      "top_m": 1.0502179861068726,
+      "bottom_m": 0.5090628862380981,
+      "height_m": 0.5411550998687744,
+      "waist_top_m": 1.0873671770095825,
+      "waist_bottom_m": 1.0399596691131592,
+      "hem_scale_z": 0.8999999761581421
+    },
+    "ratio": 0.9000000644338744,
+    "lift_mm": 60.10410189628601,
+    "waist_drift_mm": 0.0,
+    "reset": {
+      "top_m": 1.0502421855926514,
+      "bottom_m": 0.44895878434181213,
+      "height_m": 0.6012834012508392,
+      "waist_top_m": 1.0873671770095825,
+      "waist_bottom_m": 1.0399596691131592,
+      "hem_scale_z": 1.0
+    },
+    "pixels_with_channel_change_gt_5": 27279,
+    "changed_rows_gt_5": [
+      402,
+      759
+    ]
+  },
+  "expressions": {
+    "shape_key_blocks_excluding_basis": 57,
+    "driver_count": 56,
+    "drivers": {
+      "AVERAGE": 56
+    },
+    "head_control": "Suzu • cheek to chin / Glance",
+    "mouth_control": "Petal • lip parting / Soft hello",
+    "evaluations": [
+      {
+        "value": 0.0,
+        "max_vertex_delta_mm": {
+          "Pupil.L": 0.0,
+          "Pupil.R": 0.0,
+          "Petal • lip parting": 0.0,
+          "Lip brush 0": 0.0,
+          "Lip brush 1": 0.0,
+          "Suzu • cheek to chin": 0.0,
+          "Metacarpus.L": 0.0,
+          "Metacarpus.R": 0.0
+        }
+      },
+      {
+        "value": 0.5,
+        "max_vertex_delta_mm": {
+          "Pupil.L": 2.654712,
+          "Pupil.R": 2.565968,
+          "Petal • lip parting": 2.645177,
+          "Lip brush 0": 2.617364,
+          "Lip brush 1": 0.445795,
+          "Suzu • cheek to chin": 0.0,
+          "Metacarpus.L": 0.0,
+          "Metacarpus.R": 0.0
+        }
+      },
+      {
+        "value": 1.0,
+        "max_vertex_delta_mm": {
+          "Pupil.L": 5.309423,
+          "Pupil.R": 5.131924,
+          "Petal • lip parting": 5.266158,
+          "Lip brush 0": 5.234722,
+          "Lip brush 1": 0.891591,
+          "Suzu • cheek to chin": 0.0,
+          "Metacarpus.L": 0.0,
+          "Metacarpus.R": 0.0
+        }
+      },
+      {
+        "value": 0.0,
+        "max_vertex_delta_mm": {
+          "Pupil.L": 0.0,
+          "Pupil.R": 0.0,
+          "Petal • lip parting": 0.0,
+          "Lip brush 0": 0.0,
+          "Lip brush 1": 0.0,
+          "Suzu • cheek to chin": 0.0,
+          "Metacarpus.L": 0.0,
+          "Metacarpus.R": 0.0
+        }
+      }
+    ],
+    "front_projection_px": {
+      "coordinate_frame": "X = 230 + world X * 600. Y = 995 - world Z * 600. Matches the scale of the 1024 px sheet.",
+      "Pupil.L centroid": [
+        250.638,
+        105.982
+      ],
+      "Pupil.R centroid": [
+        206.248,
+        110.506
+      ],
+      "Petal • lip parting centroid": [
+        231.783,
+        141.009
+      ],
+      "Suzu • cheek to chin lowest point": [
+        232.856,
+        160.582
+      ],
+      "Metacarpus.L lowest point": [
+        376.95,
+        552.378
+      ],
+      "Metacarpus.R lowest point": [
+        75.459,
+        552.378
+      ]
+    },
+    "profile_projection_px": {
+      "nose_tip": [
+        486.953,
+        123.388
+      ]
+    },
+    "driver_check": "All drivers valid. Both controls reset to zero."
+  },
+  "roundtrip": {
+    "source": "Tsubame.blend",
+    "copy": "reopen/Local.blend",
+    "sha256_both": "4e04e1e7ed434ec9bfcfecac1f2de978abda57193878b592a8325e7263c83e8d",
+    "cover_size": [
+      660,
+      1100
+    ],
+    "front_size": [
+      510,
+      1075
+    ],
+    "samples": 5,
+    "cover_changed_pixels": 0,
+    "front_changed_pixels": 0,
+    "external_files_required": false,
+    "Portrait_changed_pixels": 0,
+    "F_changed_pixels": 0,
+    "Ear_changed_pixels": 0,
+    "Line_changed_pixels": 0,
+    "Fore_changed_pixels": 0,
+    "Flank_changed_pixels": 0,
+    "BackLocks_changed_pixels": 0,
+    "Tail_changed_pixels": 0
+  },
+  "surface_check": {
+    "Metacarpus.L": {
+      "vertices": 4332,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Metacarpus.R": {
+      "vertices": 4332,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Suzu • cheek to chin": {
+      "vertices": 22754,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Panto.L": {
+      "vertices": 3072,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Panto.R": {
+      "vertices": 3072,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Auricle.L": {
+      "vertices": 14258,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Auricle.R": {
+      "vertices": 14258,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Amethyst.L": {
+      "vertices": 1248,
+      "nonmanifold_edges": 192,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Amethyst.R": {
+      "vertices": 1248,
+      "nonmanifold_edges": 192,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Clavicle • neck": {
+      "vertices": 7554,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Metacarpus.L | high subdivision": {
+      "vertices": 17322,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Metacarpus.R | high subdivision": {
+      "vertices": 17322,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Suzu • cheek to chin | high subdivision": {
+      "vertices": 91010,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Auricle.L | high subdivision": {
+      "vertices": 57026,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Auricle.R | high subdivision": {
+      "vertices": 57026,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    },
+    "Clavicle • neck | high subdivision": {
+      "vertices": 30210,
+      "nonmanifold_edges": 0,
+      "nonadjacent_quad_overlaps": 0
+    }
+  },
+  "hair": {
+    "regions": {
+      "Scalp": 1,
+      "Fringe": 8,
+      "Temple": 19,
+      "Nape": 16,
+      "Weave": 6,
+      "Bow ends": 12
+    },
+    "surface": {
+      "Velvet • roots": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 2802.44045,
+        "vertices": 6482
+      },
+      "Fringe 00": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 27.05015,
+        "vertices": 2922
+      },
+      "Fringe 01": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 7.00056,
+        "vertices": 2922
+      },
+      "Fringe 02": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 4.32382,
+        "vertices": 2922
+      },
+      "Fringe 03": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 2.63966,
+        "vertices": 2922
+      },
+      "Fringe 04": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 18.96384,
+        "vertices": 2922
+      },
+      "Fringe 05": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 7.9455,
+        "vertices": 2922
+      },
+      "Fringe 06": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 25.15703,
+        "vertices": 2922
+      },
+      "Fringe 07": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 1.70372,
+        "vertices": 2922
+      },
+      "Temple fan 0.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 79.78785,
+        "vertices": 3242
+      },
+      "Temple fan 1.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 85.05882,
+        "vertices": 3242
+      },
+      "Sidelock 0.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 40.57364,
+        "vertices": 3242
+      },
+      "Sidelock 1.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 19.23949,
+        "vertices": 3242
+      },
+      "Sidelock 2.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 58.80621,
+        "vertices": 3242
+      },
+      "Ear veil.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 61.00008,
+        "vertices": 3242
+      },
+      "Nape return.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 24.2595,
+        "vertices": 3242
+      },
+      "Temple fan 0.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 78.39342,
+        "vertices": 3242
+      },
+      "Temple fan 1.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 85.0091,
+        "vertices": 3242
+      },
+      "Sidelock 0.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 44.38964,
+        "vertices": 3242
+      },
+      "Sidelock 1.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 20.96209,
+        "vertices": 3242
+      },
+      "Sidelock 2.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 60.54995,
+        "vertices": 3242
+      },
+      "Ear veil.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 59.6761,
+        "vertices": 3242
+      },
+      "Nape return.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 22.35781,
+        "vertices": 3242
+      },
+      "Long crescent.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 14.71686,
+        "vertices": 2210
+      },
+      "Long crescent.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 6.965,
+        "vertices": 2466
+      },
+      "Sideburn.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 17.68916,
+        "vertices": 1762
+      },
+      "Sideburn.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 17.88163,
+        "vertices": 1762
+      },
+      "Curtain.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 26.08067,
+        "vertices": 2922
+      },
+      "Comb 00.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 56.55887,
+        "vertices": 3162
+      },
+      "Comb 01.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 97.895,
+        "vertices": 3162
+      },
+      "Comb 02.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 107.54546,
+        "vertices": 3162
+      },
+      "Comb 03.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 115.7526,
+        "vertices": 3162
+      },
+      "Comb 04.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 105.72626,
+        "vertices": 3162
+      },
+      "Comb 05.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 84.34418,
+        "vertices": 3162
+      },
+      "Comb 06.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 25.62904,
+        "vertices": 3162
+      },
+      "Comb 07.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 18.73404,
+        "vertices": 3162
+      },
+      "Comb 00.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 59.39372,
+        "vertices": 3162
+      },
+      "Comb 01.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 100.54869,
+        "vertices": 3162
+      },
+      "Comb 02.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 122.46935,
+        "vertices": 3162
+      },
+      "Comb 03.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 129.39232,
+        "vertices": 3162
+      },
+      "Comb 04.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 120.57871,
+        "vertices": 3162
+      },
+      "Comb 05.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 92.36825,
+        "vertices": 3162
+      },
+      "Comb 06.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 22.45532,
+        "vertices": 3162
+      },
+      "Comb 07.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 17.34781,
+        "vertices": 3162
+      },
+      "Plait 0.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 72.10562,
+        "vertices": 10442
+      },
+      "Plait 1.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 72.64459,
+        "vertices": 10442
+      },
+      "Plait 2.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 71.93766,
+        "vertices": 10442
+      },
+      "Tassel 0.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.8092,
+        "vertices": 1826
+      },
+      "Tassel 1.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.58031,
+        "vertices": 1826
+      },
+      "Tassel 2.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 11.74033,
+        "vertices": 1826
+      },
+      "Tassel 3.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.76314,
+        "vertices": 1826
+      },
+      "Tassel 4.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 11.13155,
+        "vertices": 1826
+      },
+      "Tassel 5.R": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.78234,
+        "vertices": 1826
+      },
+      "Plait 0.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 72.13579,
+        "vertices": 10442
+      },
+      "Plait 1.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 72.58284,
+        "vertices": 10442
+      },
+      "Plait 2.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 71.93846,
+        "vertices": 10442
+      },
+      "Tassel 0.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.80919,
+        "vertices": 1826
+      },
+      "Tassel 1.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.58031,
+        "vertices": 1826
+      },
+      "Tassel 2.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 11.74033,
+        "vertices": 1826
+      },
+      "Tassel 3.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.76314,
+        "vertices": 1826
+      },
+      "Tassel 4.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 11.13155,
+        "vertices": 1826
+      },
+      "Tassel 5.L": {
+        "nonmanifold": 0,
+        "overlap": 0,
+        "volume_cc": 10.78234,
+        "vertices": 1826
+      }
+    },
+    "plait_join": {
+      "Plait 0.R": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      },
+      "Plait 1.R": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      },
+      "Plait 2.R": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      },
+      "Plait 0.L": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      },
+      "Plait 1.L": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      },
+      "Plait 2.L": {
+        "head": true,
+        "tied": true,
+        "other_two": 2
+      }
+    },
+    "not_attached": [],
+    "ear_interference": {},
+    "lens_interference": {},
+    "scope": "Evaluated mesh at viewport subdivision. Contact graph includes the underlying head. Edges are surface intersections. Overlap numbers exclude face pairs with a shared vertex. Ornament curves and outline shells are outside the mesh test.",
+    "locks": {
+      "Fringe 00": {
+        "id": "H01",
+        "kind": "Fringe",
+        "region": "Central fan, leading point above bridge",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.377,
+          -3.616,
+          20.209
+        ],
+        "mid": [
+          -8.26,
+          -58.086,
+          50.25
+        ],
+        "end": [
+          -2.261,
+          -61.214,
+          104.95
+        ]
+      },
+      "Fringe 01": {
+        "id": "H02",
+        "kind": "Fringe",
+        "region": "Narrow overlap to viewer left of the bridge",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.606,
+          -3.497,
+          20.148
+        ],
+        "mid": [
+          -12.571,
+          -56.214,
+          47.687
+        ],
+        "end": [
+          -7.209,
+          -60.446,
+          103.21
+        ]
+      },
+      "Fringe 02": {
+        "id": "H03",
+        "kind": "Fringe",
+        "region": "Narrow isolated tooth over viewer-right inner brow",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.186,
+          -3.607,
+          20.218
+        ],
+        "mid": [
+          -2.058,
+          -52.981,
+          43.0
+        ],
+        "end": [
+          7.64,
+          -59.316,
+          101.47
+        ]
+      },
+      "Fringe 03": {
+        "id": "H04",
+        "kind": "Fringe",
+        "region": "Raised overlap on left side of the middle lock",
+        "surface_curves": 1,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.484,
+          -3.578,
+          20.187
+        ],
+        "mid": [
+          -11.225,
+          -60.635,
+          50.125
+        ],
+        "end": [
+          -4.58,
+          -61.596,
+          105.44
+        ]
+      },
+      "Fringe 04": {
+        "id": "H05",
+        "kind": "Fringe",
+        "region": "Diagonal fringe towards viewer-right hinge",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.076,
+          -3.549,
+          20.203
+        ],
+        "mid": [
+          6.289,
+          -55.878,
+          49.0
+        ],
+        "end": [
+          36.947,
+          -43.256,
+          100.1
+        ]
+      },
+      "Fringe 05": {
+        "id": "H06",
+        "kind": "Fringe",
+        "region": "Viewer-left fine split over brow",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.753,
+          -3.337,
+          20.08
+        ],
+        "mid": [
+          -17.276,
+          -49.206,
+          44.125
+        ],
+        "end": [
+          -27.459,
+          -54.086,
+          102.42
+        ]
+      },
+      "Fringe 06": {
+        "id": "H07",
+        "kind": "Fringe",
+        "region": "Viewer-left weight above outside lens",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.936,
+          -3.005,
+          19.96
+        ],
+        "mid": [
+          -27.498,
+          -50.273,
+          51.0
+        ],
+        "end": [
+          -41.506,
+          -36.647,
+          118.35
+        ]
+      },
+      "Fringe 07": {
+        "id": "H08",
+        "kind": "Fringe",
+        "region": "Diagonal hairline just beside viewer-right fringe",
+        "surface_curves": 1,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.941,
+          -3.4,
+          20.154
+        ],
+        "mid": [
+          1.788,
+          -50.583,
+          41.0
+        ],
+        "end": [
+          31.658,
+          -53.467,
+          98.88
+        ]
+      },
+      "Temple fan 0.L": {
+        "id": "H24",
+        "kind": "Temple",
+        "region": "Middle temple underlap to the braid",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.808,
+          -3.025,
+          20.029
+        ],
+        "mid": [
+          39.599,
+          -30.308,
+          64.5
+        ],
+        "end": [
+          41.214,
+          14.302,
+          161.0
+        ]
+      },
+      "Temple fan 1.L": {
+        "id": "H26",
+        "kind": "Temple",
+        "region": "Side silhouette behind the pinna",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.815,
+          -2.158,
+          19.79
+        ],
+        "mid": [
+          47.032,
+          -11.413,
+          68.0
+        ],
+        "end": [
+          39.509,
+          13.996,
+          161.0
+        ]
+      },
+      "Sidelock 0.L": {
+        "id": "H18",
+        "kind": "Temple",
+        "region": "Long pointed lock just ahead of ear, below jaw",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.094,
+          -3.562,
+          20.207
+        ],
+        "mid": [
+          32.298,
+          -45.208,
+          68.0
+        ],
+        "end": [
+          38.496,
+          -21.21,
+          160.0
+        ]
+      },
+      "Sidelock 1.L": {
+        "id": "H20",
+        "kind": "Temple",
+        "region": "Fine secondary crescent on cheek",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.007,
+          -3.487,
+          20.184
+        ],
+        "mid": [
+          27.474,
+          -46.247,
+          61.0
+        ],
+        "end": [
+          33.417,
+          -30.868,
+          141.0
+        ]
+      },
+      "Sidelock 2.L": {
+        "id": "H22",
+        "kind": "Temple",
+        "region": "Diagonal canopy across the top of the ear",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.911,
+          -3.345,
+          20.136
+        ],
+        "mid": [
+          38.744,
+          -35.875,
+          68.0
+        ],
+        "end": [
+          46.349,
+          17.416,
+          145.0
+        ]
+      },
+      "Ear veil.L": {
+        "id": "H10",
+        "kind": "Temple",
+        "region": "Underside of canopy tucking behind the helix",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.786,
+          -2.845,
+          19.971
+        ],
+        "mid": [
+          43.802,
+          -22.118,
+          68.0
+        ],
+        "end": [
+          41.297,
+          9.736,
+          160.0
+        ]
+      },
+      "Nape return.L": {
+        "id": "H14",
+        "kind": "Temple",
+        "region": "Short underlayer behind earlobe",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          37.79,
+          9.859,
+          84.0
+        ],
+        "mid": [
+          41.565,
+          17.484,
+          132.0
+        ],
+        "end": [
+          41.337,
+          10.137,
+          164.0
+        ]
+      },
+      "Temple fan 0.R": {
+        "id": "H25",
+        "kind": "Temple",
+        "region": "Middle temple underlap to the braid",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.84,
+          -3.203,
+          20.029
+        ],
+        "mid": [
+          -43.067,
+          -28.454,
+          68.0
+        ],
+        "end": [
+          -41.192,
+          14.294,
+          161.485
+        ]
+      },
+      "Temple fan 1.R": {
+        "id": "H27",
+        "kind": "Temple",
+        "region": "Side silhouette behind the pinna",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.124,
+          -2.384,
+          19.79
+        ],
+        "mid": [
+          -50.191,
+          -10.536,
+          71.5
+        ],
+        "end": [
+          -39.496,
+          13.991,
+          161.485
+        ]
+      },
+      "Sidelock 0.R": {
+        "id": "H19",
+        "kind": "Temple",
+        "region": "Long pointed lock just ahead of ear, below jaw",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.391,
+          -3.613,
+          20.207
+        ],
+        "mid": [
+          -31.508,
+          -45.995,
+          68.0
+        ],
+        "end": [
+          -38.495,
+          -21.21,
+          160.52
+        ]
+      },
+      "Sidelock 1.R": {
+        "id": "H21",
+        "kind": "Temple",
+        "region": "Fine secondary crescent on cheek",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.497,
+          -3.571,
+          20.184
+        ],
+        "mid": [
+          -27.882,
+          -46.221,
+          61.0
+        ],
+        "end": [
+          -33.417,
+          -30.868,
+          142.578
+        ]
+      },
+      "Sidelock 2.R": {
+        "id": "H23",
+        "kind": "Temple",
+        "region": "Diagonal canopy across the top of the ear",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.636,
+          -3.471,
+          20.136
+        ],
+        "mid": [
+          -38.809,
+          -36.73,
+          68.0
+        ],
+        "end": [
+          -46.088,
+          17.31,
+          146.293
+        ]
+      },
+      "Ear veil.R": {
+        "id": "H11",
+        "kind": "Temple",
+        "region": "Underside of canopy tucking behind the helix",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.921,
+          -3.041,
+          19.971
+        ],
+        "mid": [
+          -44.591,
+          -23.234,
+          68.0
+        ],
+        "end": [
+          -41.283,
+          9.733,
+          160.52
+        ]
+      },
+      "Nape return.R": {
+        "id": "H15",
+        "kind": "Temple",
+        "region": "Short underlayer behind earlobe",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -38.665,
+          10.094,
+          87.776
+        ],
+        "mid": [
+          -41.263,
+          17.341,
+          134.314
+        ],
+        "end": [
+          -41.328,
+          10.135,
+          164.391
+        ]
+      },
+      "Long crescent.R": {
+        "id": "H13",
+        "kind": "Temple",
+        "region": "Loose weight on far side of face",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -22.932,
+          -28.909,
+          43.0
+        ],
+        "mid": [
+          -53.679,
+          -30.464,
+          116.0
+        ],
+        "end": [
+          -37.225,
+          6.68,
+          157.16
+        ]
+      },
+      "Long crescent.L": {
+        "id": "H12",
+        "kind": "Temple",
+        "region": "Ribbon above ear swept into the outer curl",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          25.916,
+          -28.619,
+          53.0
+        ],
+        "mid": [
+          57.221,
+          11.127,
+          104.0
+        ],
+        "end": [
+          47.58,
+          23.996,
+          148.26
+        ]
+      },
+      "Sideburn.R": {
+        "id": "H17",
+        "kind": "Temple",
+        "region": "Fine hair under the hinge",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -26.842,
+          -29.853,
+          63.2
+        ],
+        "mid": [
+          -39.347,
+          -14.638,
+          105.595
+        ],
+        "end": [
+          -36.53,
+          -15.638,
+          121.53
+        ]
+      },
+      "Sideburn.L": {
+        "id": "H16",
+        "kind": "Temple",
+        "region": "Fine hair under the hinge",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          26.842,
+          -29.853,
+          58.42
+        ],
+        "mid": [
+          39.377,
+          -14.646,
+          100.815
+        ],
+        "end": [
+          36.534,
+          -15.64,
+          116.75
+        ]
+      },
+      "Curtain.R": {
+        "id": "H09",
+        "kind": "Temple",
+        "region": "Far-side underlap beneath loose crescent",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -24.928,
+          -29.893,
+          43.0
+        ],
+        "mid": [
+          -50.404,
+          -30.296,
+          106.2
+        ],
+        "end": [
+          -39.909,
+          3.399,
+          153.0
+        ]
+      },
+      "Comb 00.L": {
+        "id": "H28",
+        "kind": "Nape",
+        "region": "Inner hairline",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.883,
+          1.425,
+          20.219
+        ],
+        "mid": [
+          5.238,
+          44.474,
+          80.385
+        ],
+        "end": [
+          40.11,
+          19.156,
+          163.234
+        ]
+      },
+      "Comb 01.L": {
+        "id": "H30",
+        "kind": "Nape",
+        "region": "Inward fold from central part",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.766,
+          1.389,
+          20.199
+        ],
+        "mid": [
+          9.849,
+          51.403,
+          80.385
+        ],
+        "end": [
+          39.439,
+          18.529,
+          164.954
+        ]
+      },
+      "Comb 02.L": {
+        "id": "H32",
+        "kind": "Nape",
+        "region": "Crown to low tie",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.491,
+          0.947,
+          20.015
+        ],
+        "mid": [
+          22.665,
+          44.429,
+          73.205
+        ],
+        "end": [
+          40.342,
+          18.441,
+          161.935
+        ]
+      },
+      "Comb 03.L": {
+        "id": "H34",
+        "kind": "Nape",
+        "region": "Posterior arc",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.317,
+          0.296,
+          19.815
+        ],
+        "mid": [
+          33.082,
+          33.712,
+          73.205
+        ],
+        "end": [
+          38.603,
+          15.993,
+          163.948
+        ]
+      },
+      "Comb 04.L": {
+        "id": "H36",
+        "kind": "Nape",
+        "region": "Overlapping side fan",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -2.156,
+          -0.439,
+          19.687
+        ],
+        "mid": [
+          41.05,
+          21.04,
+          73.205
+        ],
+        "end": [
+          39.388,
+          14.445,
+          163.767
+        ]
+      },
+      "Comb 05.L": {
+        "id": "H38",
+        "kind": "Nape",
+        "region": "Outer feather",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.93,
+          -1.486,
+          19.685
+        ],
+        "mid": [
+          45.54,
+          6.13,
+          69.615
+        ],
+        "end": [
+          40.381,
+          13.993,
+          157.615
+        ]
+      },
+      "Comb 06.L": {
+        "id": "H40",
+        "kind": "Nape",
+        "region": "Turn in front of braid",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          43.842,
+          14.024,
+          84.081
+        ],
+        "mid": [
+          50.083,
+          23.366,
+          133.076
+        ],
+        "end": [
+          40.319,
+          6.997,
+          165.959
+        ]
+      },
+      "Comb 07.L": {
+        "id": "H42",
+        "kind": "Nape",
+        "region": "Central return",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          1.026,
+          45.033,
+          81.207
+        ],
+        "mid": [
+          19.789,
+          49.962,
+          137.559
+        ],
+        "end": [
+          39.394,
+          18.184,
+          163.948
+        ]
+      },
+      "Comb 00.R": {
+        "id": "H29",
+        "kind": "Nape",
+        "region": "Inner hairline",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.319,
+          1.35,
+          20.219
+        ],
+        "mid": [
+          -6.088,
+          45.422,
+          80.385
+        ],
+        "end": [
+          -40.084,
+          19.142,
+          163.379
+        ]
+      },
+      "Comb 01.R": {
+        "id": "H31",
+        "kind": "Nape",
+        "region": "Inward fold from central part",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.418,
+          1.276,
+          20.199
+        ],
+        "mid": [
+          -11.198,
+          54.036,
+          80.385
+        ],
+        "end": [
+          -39.421,
+          18.52,
+          165.072
+        ]
+      },
+      "Comb 02.R": {
+        "id": "H33",
+        "kind": "Nape",
+        "region": "Crown to low tie",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.528,
+          0.768,
+          20.015
+        ],
+        "mid": [
+          -26.155,
+          48.354,
+          73.205
+        ],
+        "end": [
+          -40.313,
+          18.427,
+          162.103
+        ]
+      },
+      "Comb 03.R": {
+        "id": "H35",
+        "kind": "Nape",
+        "region": "Posterior arc",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.474,
+          0.096,
+          19.815
+        ],
+        "mid": [
+          -38.296,
+          37.689,
+          73.205
+        ],
+        "end": [
+          -38.592,
+          15.988,
+          164.082
+        ]
+      },
+      "Comb 04.R": {
+        "id": "H37",
+        "kind": "Nape",
+        "region": "Overlapping side fan",
+        "surface_curves": 4,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.379,
+          -0.65,
+          19.687
+        ],
+        "mid": [
+          -46.739,
+          23.347,
+          73.205
+        ],
+        "end": [
+          -39.377,
+          14.441,
+          163.903
+        ]
+      },
+      "Comb 05.R": {
+        "id": "H39",
+        "kind": "Nape",
+        "region": "Outer feather",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -3.241,
+          -1.712,
+          19.685
+        ],
+        "mid": [
+          -50.336,
+          6.743,
+          69.615
+        ],
+        "end": [
+          -40.356,
+          13.984,
+          157.885
+        ]
+      },
+      "Comb 06.R": {
+        "id": "H41",
+        "kind": "Nape",
+        "region": "Turn in front of braid",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -46.022,
+          14.665,
+          86.45
+        ],
+        "mid": [
+          -49.152,
+          22.891,
+          134.981
+        ],
+        "end": [
+          -40.315,
+          6.996,
+          166.064
+        ]
+      },
+      "Comb 07.R": {
+        "id": "H43",
+        "kind": "Nape",
+        "region": "Central return",
+        "surface_curves": 2,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -1.259,
+          45.083,
+          83.252
+        ],
+        "mid": [
+          -19.683,
+          49.428,
+          138.999
+        ],
+        "end": [
+          -39.375,
+          18.175,
+          164.082
+        ]
+      },
+      "Plait 0.R": {
+        "id": "H45",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -35.762,
+          28.591,
+          137.835
+        ],
+        "mid": [
+          -50.607,
+          -25.173,
+          188.26
+        ],
+        "end": [
+          -56.72,
+          -65.425,
+          284.32
+        ]
+      },
+      "Plait 1.R": {
+        "id": "H47",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -33.477,
+          28.532,
+          138.323
+        ],
+        "mid": [
+          -42.366,
+          -25.594,
+          190.47
+        ],
+        "end": [
+          -60.846,
+          -63.487,
+          283.974
+        ]
+      },
+      "Plait 2.R": {
+        "id": "H49",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -32.761,
+          26.868,
+          137.841
+        ],
+        "mid": [
+          -50.727,
+          -21.926,
+          191.27
+        ],
+        "end": [
+          -60.244,
+          -66.088,
+          283.946
+        ]
+      },
+      "Tassel 0.R": {
+        "id": "H51",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 1",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.294,
+          -64.866,
+          283.08
+        ],
+        "mid": [
+          -53.444,
+          -65.755,
+          318.841
+        ],
+        "end": [
+          -56.326,
+          -66.466,
+          338.15
+        ]
+      },
+      "Tassel 1.R": {
+        "id": "H53",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 2",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.246,
+          -64.866,
+          283.08
+        ],
+        "mid": [
+          -66.04,
+          -65.755,
+          318.484
+        ],
+        "end": [
+          -60.727,
+          -66.466,
+          337.6
+        ]
+      },
+      "Tassel 2.R": {
+        "id": "H55",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 3",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.273,
+          -64.864,
+          283.08
+        ],
+        "mid": [
+          -59.021,
+          -67.05,
+          322.393
+        ],
+        "end": [
+          -59.229,
+          -67.23,
+          343.62
+        ]
+      },
+      "Tassel 3.R": {
+        "id": "H57",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 4",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.283,
+          -64.865,
+          283.08
+        ],
+        "mid": [
+          -56.328,
+          -73.855,
+          319.692
+        ],
+        "end": [
+          -57.69,
+          -71.228,
+          339.46
+        ]
+      },
+      "Tassel 4.R": {
+        "id": "H59",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 5",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.256,
+          -64.865,
+          283.08
+        ],
+        "mid": [
+          -63.279,
+          -71.88,
+          321.01
+        ],
+        "end": [
+          -60.526,
+          -70.067,
+          341.49
+        ]
+      },
+      "Tassel 5.R": {
+        "id": "H61",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 6",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          -59.268,
+          -64.864,
+          283.08
+        ],
+        "mid": [
+          -60.244,
+          -70.029,
+          320.335
+        ],
+        "end": [
+          -59.439,
+          -68.98,
+          340.45
+        ]
+      },
+      "Plait 0.L": {
+        "id": "H44",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          35.785,
+          28.419,
+          137.764
+        ],
+        "mid": [
+          50.275,
+          -25.116,
+          188.427
+        ],
+        "end": [
+          65.726,
+          -65.462,
+          284.318
+        ]
+      },
+      "Plait 1.L": {
+        "id": "H46",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          33.327,
+          28.662,
+          138.407
+        ],
+        "mid": [
+          42.387,
+          -25.84,
+          190.234
+        ],
+        "end": [
+          69.87,
+          -63.479,
+          283.971
+        ]
+      },
+      "Plait 2.L": {
+        "id": "H48",
+        "kind": "Weave",
+        "region": "Plait to binding",
+        "surface_curves": 7,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          32.888,
+          26.909,
+          137.829
+        ],
+        "mid": [
+          51.038,
+          -21.74,
+          191.338
+        ],
+        "end": [
+          69.215,
+          -66.061,
+          283.95
+        ]
+      },
+      "Tassel 0.L": {
+        "id": "H50",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 1",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.294,
+          -64.866,
+          283.08
+        ],
+        "mid": [
+          62.444,
+          -65.755,
+          318.841
+        ],
+        "end": [
+          65.326,
+          -66.466,
+          338.15
+        ]
+      },
+      "Tassel 1.L": {
+        "id": "H52",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 2",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.246,
+          -64.866,
+          283.08
+        ],
+        "mid": [
+          75.04,
+          -65.755,
+          318.484
+        ],
+        "end": [
+          69.727,
+          -66.466,
+          337.6
+        ]
+      },
+      "Tassel 2.L": {
+        "id": "H54",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 3",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.273,
+          -64.864,
+          283.08
+        ],
+        "mid": [
+          68.021,
+          -67.05,
+          322.393
+        ],
+        "end": [
+          68.229,
+          -67.23,
+          343.62
+        ]
+      },
+      "Tassel 3.L": {
+        "id": "H56",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 4",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.283,
+          -64.865,
+          283.08
+        ],
+        "mid": [
+          65.328,
+          -73.855,
+          319.692
+        ],
+        "end": [
+          66.69,
+          -71.228,
+          339.46
+        ]
+      },
+      "Tassel 4.L": {
+        "id": "H58",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 5",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.256,
+          -64.865,
+          283.08
+        ],
+        "mid": [
+          72.279,
+          -71.88,
+          321.01
+        ],
+        "end": [
+          69.526,
+          -70.067,
+          341.49
+        ]
+      },
+      "Tassel 5.L": {
+        "id": "H60",
+        "kind": "Bow ends",
+        "region": "Below the bow, lobe 6",
+        "surface_curves": 3,
+        "groups": [
+          "01 Root",
+          "02 Sweep",
+          "03 Tip"
+        ],
+        "start": [
+          68.268,
+          -64.864,
+          283.08
+        ],
+        "mid": [
+          69.244,
+          -70.029,
+          320.335
+        ],
+        "end": [
+          68.439,
+          -68.98,
+          340.45
+        ]
+      }
+    },
+    "flyaway_joins": {
+      "Wisp • against cheek.L": [
+        "Sidelock 0.L",
+        "Sidelock 1.L"
+      ],
+      "Wisp • against cheek.R": [
+        "Sidelock 0.R",
+        "Sidelock 1.R"
+      ],
+      "Wisp • braid lighting.L": [
+        "Nape return.L",
+        "Plait 0.L",
+        "Plait 1.L",
+        "Plait 2.L",
+        "Velvet • roots"
+      ],
+      "Wisp • braid lighting.R": [
+        "Nape return.R",
+        "Plait 0.R",
+        "Plait 1.R",
+        "Plait 2.R",
+        "Velvet • roots"
+      ],
+      "Wisp • braid root loop.L": [
+        "Comb 04.L",
+        "Comb 05.L",
+        "Comb 06.L",
+        "Plait 0.L",
+        "Temple fan 0.L",
+        "Temple fan 1.L"
+      ],
+      "Wisp • braid root loop.R": [
+        "Comb 04.R",
+        "Comb 05.R",
+        "Comb 06.R",
+        "Plait 0.R",
+        "Temple fan 0.R",
+        "Temple fan 1.R"
+      ],
+      "Wisp • brow arc": [
+        "Fringe 04",
+        "Fringe 07"
+      ],
+      "Wisp • centre return": [
+        "Fringe 00"
+      ],
+      "Wisp • curl -1.L": [
+        "Tassel 0.L",
+        "Tassel 1.L",
+        "Tassel 2.L",
+        "Tassel 3.L",
+        "Tassel 4.L",
+        "Tassel 5.L"
+      ],
+      "Wisp • curl -1.R": [
+        "Tassel 0.R",
+        "Tassel 1.R",
+        "Tassel 2.R",
+        "Tassel 3.R",
+        "Tassel 4.R",
+        "Tassel 5.R"
+      ],
+      "Wisp • curl 1.L": [
+        "Tassel 0.L",
+        "Tassel 1.L",
+        "Tassel 2.L",
+        "Tassel 3.L",
+        "Tassel 4.L",
+        "Tassel 5.L"
+      ],
+      "Wisp • curl 1.R": [
+        "Tassel 0.R",
+        "Tassel 1.R",
+        "Tassel 2.R",
+        "Tassel 3.R",
+        "Tassel 4.R",
+        "Tassel 5.R"
+      ],
+      "Wisp • curl echo -1.L": [
+        "Tassel 0.L",
+        "Tassel 2.L",
+        "Tassel 3.L"
+      ],
+      "Wisp • curl echo -1.R": [
+        "Tassel 0.R",
+        "Tassel 2.R",
+        "Tassel 3.R"
+      ],
+      "Wisp • curl echo 1.L": [
+        "Tassel 1.L",
+        "Tassel 2.L",
+        "Tassel 4.L",
+        "Tassel 5.L"
+      ],
+      "Wisp • curl echo 1.R": [
+        "Tassel 1.R",
+        "Tassel 2.R",
+        "Tassel 4.R",
+        "Tassel 5.R"
+      ],
+      "Wisp • folded return.R": [
+        "Curtain.R",
+        "Long crescent.R",
+        "Sidelock 2.R",
+        "Temple fan 0.R",
+        "Velvet • roots"
+      ],
+      "Wisp • inner loop.L": [
+        "Ear veil.L",
+        "Sidelock 2.L",
+        "Temple fan 0.L"
+      ],
+      "Wisp • inner loop.R": [
+        "Ear veil.R",
+        "Sidelock 2.R",
+        "Temple fan 0.R",
+        "Velvet • roots"
+      ],
+      "Wisp • left lift.R": [
+        "Sidelock 2.R",
+        "Temple fan 0.R",
+        "Velvet • roots"
+      ],
+      "Wisp • low fork": [
+        "Fringe 05"
+      ],
+      "Wisp • nape contour.L": [
+        "Comb 00.L",
+        "Comb 01.L",
+        "Comb 03.L",
+        "Comb 04.L",
+        "Plait 0.L",
+        "Velvet • roots"
+      ],
+      "Wisp • nape contour.R": [
+        "Comb 00.R",
+        "Comb 01.R",
+        "Comb 03.R",
+        "Comb 04.R",
+        "Plait 0.R",
+        "Velvet • roots"
+      ],
+      "Wisp • nape edge.L": [
+        "Comb 00.L",
+        "Comb 01.L"
+      ],
+      "Wisp • nape edge.R": [
+        "Comb 00.R",
+        "Comb 01.R",
+        "Comb 07.R"
+      ],
+      "Wisp • neck wisp.R": [
+        "Sidelock 0.R",
+        "Sidelock 1.R"
+      ],
+      "Wisp • outer loop.L": [
+        "Long crescent.L",
+        "Sidelock 0.L",
+        "Sidelock 2.L",
+        "Temple fan 0.L",
+        "Temple fan 1.L"
+      ],
+      "Wisp • outer loop.R": [
+        "Sidelock 0.R",
+        "Sidelock 2.R",
+        "Temple fan 0.R",
+        "Temple fan 1.R"
+      ],
+      "Wisp • overhang.R": [
+        "Fringe 05",
+        "Fringe 06",
+        "Sidelock 0.R",
+        "Sidelock 1.R"
+      ],
+      "Wisp • returning hair.L": [
+        "Plait 0.L",
+        "Plait 2.L",
+        "Velvet • roots"
+      ],
+      "Wisp • returning hair.R": [
+        "Plait 0.R",
+        "Plait 2.R",
+        "Velvet • roots"
+      ],
+      "Wisp • satin loop.R": [
+        "Curtain.R",
+        "Long crescent.R",
+        "Sidelock 2.R"
+      ],
+      "Wisp • slender lift.L": [
+        "Sidelock 0.L",
+        "Sidelock 1.L",
+        "Sidelock 2.L"
+      ],
+      "Wisp • swept contour.L": [
+        "Sidelock 2.L",
+        "Temple fan 0.L",
+        "Temple fan 1.L"
+      ],
+      "Wisp • turn under.L": [
+        "Comb 04.L",
+        "Comb 05.L",
+        "Long crescent.L",
+        "Plait 2.L",
+        "Temple fan 0.L",
+        "Temple fan 1.L"
+      ],
+      "Wisp • turn under.R": [
+        "Comb 04.R",
+        "Comb 05.R",
+        "Plait 1.R",
+        "Plait 2.R",
+        "Temple fan 0.R",
+        "Temple fan 1.R"
+      ]
+    },
+    "station_units": "Coordinates in 1/600 m at the centres of control rings. x positive towards the left of the character, y posterior, third coordinate measures down from 995/600 m."
+  },
+  "auricular_geometry": {
+    "Auricle.L": {
+      "local_height_mm": 48.189,
+      "local_width_mm": 33.239,
+      "evaluated_vertices": 57026,
+      "projection_mm": {
+        "helix / scapha": 4.417,
+        "antihelix / lower concha": 7.001,
+        "tragus / lower concha": 7.889,
+        "tragus / canal": 8.295,
+        "superior crus / fossa": 3.49,
+        "inferior crus / fossa": 1.983
+      }
+    },
+    "Auricle.R": {
+      "local_height_mm": 48.189,
+      "local_width_mm": 33.239,
+      "evaluated_vertices": 57026,
+      "projection_mm": {
+        "helix / scapha": 4.417,
+        "antihelix / lower concha": 7.001,
+        "tragus / lower concha": 7.889,
+        "tragus / canal": 8.295,
+        "superior crus / fossa": 3.49,
+        "inferior crus / fossa": 1.983
+      }
+    },
+    "scope": "Distances in mm along the authored relief axis of each pinna at render subdivision. Pose and ear slant removed. Surface stations use a disk of 0.49 drawing units. These are geometry samples on a stylised character."
+  },
+  "plait_clearance_mm": {
+    "Plait 0.L / Sailor • fall.L": 3.995,
+    "Plait 0.L / Regatta tape 0.L": 8.722,
+    "Plait 0.L / Regatta tape 1.L": 6.39,
+    "Plait 0.L / Neckerchief.L": 12.622,
+    "Plait 1.L / Sailor • fall.L": 3.112,
+    "Plait 1.L / Regatta tape 0.L": 6.578,
+    "Plait 1.L / Regatta tape 1.L": 7.032,
+    "Plait 1.L / Neckerchief.L": 12.248,
+    "Plait 2.L / Sailor • fall.L": 5.608,
+    "Plait 2.L / Regatta tape 0.L": 6.113,
+    "Plait 2.L / Regatta tape 1.L": 8.485,
+    "Plait 2.L / Neckerchief.L": 5.312,
+    "Plait 0.R / Sailor • fall.R": 3.933,
+    "Plait 0.R / Regatta tape 0.R": 9.13,
+    "Plait 0.R / Regatta tape 1.R": 6.533,
+    "Plait 0.R / Neckerchief.R": 12.138,
+    "Plait 1.R / Sailor • fall.R": 2.93,
+    "Plait 1.R / Regatta tape 0.R": 6.9,
+    "Plait 1.R / Regatta tape 1.R": 6.75,
+    "Plait 1.R / Neckerchief.R": 9.355,
+    "Plait 2.R / Sailor • fall.R": 5.33,
+    "Plait 2.R / Regatta tape 0.R": 5.687,
+    "Plait 2.R / Regatta tape 1.R": 7.773,
+    "Plait 2.R / Neckerchief.R": 5.017
+  },
+  "plait_scope": "Approximate closest clearances from each plait strand to the collar, the two rows of tape and the scarf on its own side. No BVH overlap detected for those 24 pairs on evaluated viewport geometry. Intentional attachments are excluded.",
+  "blouse_depth_mm": {
+    "205": 110.057,
+    "214": 130.553,
+    "224": 151.568,
+    "234": 166.413,
+    "244": 179.84,
+    "254": 191.313,
+    "264": 199.152,
+    "274": 200.68,
+    "284": 196.22,
+    "294": 190.463,
+    "304": 185.393,
+    "314": 180.188,
+    "324": 175.697,
+    "334": 173.0,
+    "344": 175.65,
+    "350": 181.18
+  },
+  "blouse_scope": "Outer blouse shell at X = 0.1/600 metres, excluding ribbons, sleeves, hair and other layers. Each key is a construction height measured down from the 995/600 m datum in 1/600 m intervals.",
+  "surface_scope": "BVH pair checks within each evaluated object, excluding faces sharing a vertex. High subdivision sets the geometric Subdivision Surface modifier to the render subdivision level in memory. Excludes the render-only outline shell. The iris inlays (Amethyst) are intentionally open surfaces.",
+  "scope": "Character meshes in the source cage. Viewport triangle count excludes curves, render subdivision and render-only ink. Boundaries include tailored sheets and eye details."
+}
